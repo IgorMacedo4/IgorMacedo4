@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T13:15:04.372Z",
+  "generatedAt": "2027-01-01T13:46:13.736Z",
   "login": "IgorMacedo4",
   "name": "Igor Macedo",
   "followers": 3,
@@ -10,7 +10,6 @@
   "contributionsYear": 1061,
   "streak": 0,
   "recent": [
-    3,
     2,
     0,
     3,
@@ -53,6 +52,7 @@
     0,
     0,
     4,
+    0,
     0,
     0,
     0
@@ -100,10 +100,6 @@
   ],
   "activity": [
     {
-      "year": "2022",
-      "count": 8
-    },
-    {
       "year": "2023",
       "count": 8
     },
@@ -117,7 +113,11 @@
     },
     {
       "year": "2026",
-      "count": 6
+      "count": 5
+    },
+    {
+      "year": "2027",
+      "count": 1
     }
   ]
 }
